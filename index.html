@@ -66,11 +66,11 @@ section{padding:48px 0;}
 
 /* ── BTNS ── */
 @keyframes btnShake{0%,100%{transform:translateX(0);}25%{transform:translateX(-3px);}75%{transform:translateX(3px);}}
-.btn-or{display:inline-flex;align-items:center;gap:8px;background:var(--or);color:#fff;
+.btn-or{display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#fff;
   font-weight:700;font-size:.88rem;padding:13px 26px;border-radius:10px;
   transition:background .2s;cursor:pointer;border:none;font-family:var(--body);
   animation:btnShake 1.4s ease-in-out infinite;}
-.btn-or:hover{background:var(--or2);animation:none;transform:translateY(-2px);}
+.btn-or:hover{background:#2CE07B;animation:none;transform:translateY(-2px);}
 .btn-ghost{display:inline-flex;align-items:center;gap:8px;background:transparent;
   color:var(--text);font-weight:600;font-size:.88rem;padding:13px 26px;
   border-radius:10px;border:1px solid var(--border2);transition:border-color .2s,background .2s;}
@@ -88,8 +88,8 @@ nav.scrolled{background:rgba(5,5,5,.95);backdrop-filter:blur(24px);border-bottom
 .nav-links{display:flex;gap:32px;list-style:none;}
 .nav-links a{color:var(--muted);font-size:.84rem;font-weight:500;transition:color .2s;}
 .nav-links a:hover{color:var(--white);}
-.nav-cta{background:var(--or);color:#fff;padding:9px 22px;border-radius:9px;font-size:.83rem;font-weight:700;transition:background .2s;border:none;animation:btnShake 1.4s ease-in-out infinite;}
-.nav-cta:hover{background:var(--or2);animation:none;transform:translateY(-1px);}
+.nav-cta{background:#25D366;color:#fff;padding:9px 22px;border-radius:9px;font-size:.83rem;font-weight:700;transition:background .2s;border:none;animation:btnShake 1.4s ease-in-out infinite;}
+.nav-cta:hover{background:#2CE07B;animation:none;transform:translateY(-1px);}
 .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px;}
 .hamburger span{width:22px;height:2px;background:var(--text);border-radius:2px;display:block;}
 .mobile-menu{display:none;position:fixed;top:56px;left:0;right:0;background:var(--bg2);
@@ -274,7 +274,7 @@ nav.scrolled{background:rgba(5,5,5,.95);backdrop-filter:blur(24px);border-bottom
 .footer-cta-band h3{font-family:var(--display);font-size:clamp(1.45rem,3vw,2.1rem);font-weight:800;
   color:#fff;letter-spacing:-.03em;line-height:1.15;max-width:580px;}
 .footer-cta-band h3 span{opacity:.75;font-size:85%;}
-.footer-cta-band a{flex-shrink:0;background:#fff;color:var(--or);padding:14px 30px;
+.footer-cta-band a{flex-shrink:0;background:#25D366;color:#fff;box-shadow:0 10px 24px -10px rgba(0,0,0,.45);padding:14px 30px;
   border-radius:10px;font-weight:800;font-size:.92rem;transition:opacity .2s,transform .15s;white-space:nowrap;
   animation:btnShake 1.4s ease-in-out infinite;}
 .footer-cta-band a:hover{opacity:.92;transform:translateY(-2px);animation:none;}
@@ -320,11 +320,11 @@ footer{background:#080808;border-top:1px solid rgba(255,255,255,.05);padding:28p
 .sticky-cta.show{bottom:0;}
 .sticky-cta-txt{font-size:.88rem;color:var(--muted);font-weight:500;}
 .sticky-cta-txt strong{color:var(--white);}
-.sticky-cta-btn{flex-shrink:0;background:var(--or);color:#fff;padding:10px 22px;
+.sticky-cta-btn{flex-shrink:0;background:#25D366;color:#fff;padding:10px 22px;
   border-radius:9px;font-size:.84rem;font-weight:700;display:flex;align-items:center;gap:7px;transition:background .2s;
   animation:btnShake 1.4s ease-in-out infinite;}
 .sticky-cta-btn:hover{animation:none;}
-.sticky-cta-btn:hover{background:var(--or2);}
+.sticky-cta-btn:hover{background:#2CE07B;}
 
 .scroll-top{position:fixed;bottom:24px;right:24px;width:40px;height:40px;
   background:var(--card2);border:1px solid var(--border2);border-radius:10px;
@@ -506,6 +506,7 @@ footer{background:#080808;border-top:1px solid rgba(255,255,255,.05);padding:28p
   </div>
   <div class="testi-track-outer">
     <div class="testi-track">
+      <div class="testi-card"><img src="https://i.ibb.co/0jh4x12L/Whats-App-Image-2026-12-06-at-00-51-29.jpg" alt="Client feedback" loading="lazy"></div>
       <div class="testi-card"><img src="https://i.ibb.co/B5H9t19N/Feedback-3.jpg" alt="Client feedback" loading="lazy"></div>
       <div class="testi-card"><img src="https://i.ibb.co/8y248DY/Feedback-2.jpg" alt="Client feedback" loading="lazy"></div>
       <div class="testi-card"><img src="https://i.ibb.co/pvwmm1nt/Feedback-10.jpg" alt="Client feedback" loading="lazy"></div>
@@ -517,6 +518,7 @@ footer{background:#080808;border-top:1px solid rgba(255,255,255,.05);padding:28p
       <div class="testi-card"><img src="https://i.ibb.co/Kp53DNrM/Feedback-4.jpg" alt="Client feedback" loading="lazy"></div>
       <div class="testi-card"><img src="https://i.ibb.co/rK5SDtRg/Feedback-7.jpg" alt="Client feedback" loading="lazy"></div>
       <!-- duplicate for loop -->
+      <div class="testi-card" aria-hidden="true"><img src="https://i.ibb.co/0jh4x12L/Whats-App-Image-2026-12-06-at-00-51-29.jpg" alt="" loading="lazy"></div>
       <div class="testi-card" aria-hidden="true"><img src="https://i.ibb.co/B5H9t19N/Feedback-3.jpg" alt="" loading="lazy"></div>
       <div class="testi-card" aria-hidden="true"><img src="https://i.ibb.co/8y248DY/Feedback-2.jpg" alt="" loading="lazy"></div>
       <div class="testi-card" aria-hidden="true"><img src="https://i.ibb.co/pvwmm1nt/Feedback-10.jpg" alt="" loading="lazy"></div>
